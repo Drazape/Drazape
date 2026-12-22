@@ -1,5 +1,5 @@
 # 💫 About Me
-The following sections describe what I mostly focus on:
+The following sections describe what I mostly focus on
 ## Domains
 The following are my preferred domains:
 - Native software development
